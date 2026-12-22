@@ -1,0 +1,27 @@
+name: update-nse-data
+# Public market data only. Weekday evenings IST (19:07, 20:37) + manual.
+on:
+  schedule:
+    - cron: "37 13 * * 1-5"
+    - cron: "7 15 * * 1-5"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: update-nse-data, cancel-in-progress: false }
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install requests pandas pyarrow
+      - run: python3 update.py
+      - name: Commit
+        run: |
+          git config user.name "nse-data-bot"; git config user.email "actions@users.noreply.github.com"
+          git add eqbe_2026.parquet LAST_SESSION.txt 2>/dev/null || true
+          git diff --cached --quiet && { echo "nothing new"; exit 0; }
+          git commit -m "NSE data through $(cat LAST_SESSION.txt)"
+          for i in 1 2 3; do git pull --rebase --autostash && git push && exit 0; sleep 5; done; echo "PUSH FAILED"; exit 1
