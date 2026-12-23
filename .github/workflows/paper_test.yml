@@ -1,0 +1,43 @@
+name: paper-test
+# Research paper test, no orders (see paper_test/README.md). Runs after each futures download, and by the clock in case that is missed:
+# 21:37 and 23:07 IST Mon-Fri, 07:07 and 07:42 IST Mon-Sat. GitHub may start these up to an hour late; picks must be saved by 08:55 IST.
+on:
+  workflow_run: { workflows: [update-nse-futures], types: [completed], branches: [main] }
+  schedule:
+    - cron: "7 16 * * 1-5"
+    - cron: "37 17 * * 1-5"
+    - cron: "37 1 * * 1-6"
+    - cron: "12 2 * * 1-6"
+  workflow_dispatch:
+    inputs:
+      compare:
+        description: "Only repeat this logged evening and compare (YYYY-MM-DD). Empty = a normal run"
+        required: false
+        default: ""
+permissions:
+  contents: write
+concurrency: { group: "paper-test${{ inputs.compare && '-compare' || '' }}", cancel-in-progress: false }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - run: pip install -q -r paper_test/requirements.txt
+      - name: Paper test
+        env:
+          COMPARE: ${{ inputs.compare }}
+          SCHED: ${{ github.event.schedule }}
+          KEEP: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
+        run: |
+          git config user.name "nse-data-bot"; git config user.email "actions@users.noreply.github.com"
+          set +e; set -o pipefail
+          if [ -n "$COMPARE" ]; then bash paper_test/run.sh compare "$COMPARE" 2>&1 | tee /tmp/out.txt; RC=$?
+          else bash paper_test/run.sh 2>&1 | tee /tmp/out.txt; RC=$?; fi
+          { echo '```'; tail -n 60 /tmp/out.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          # the last run before the open goes red if it is still waiting, because that session is then missed
+          [ "$RC" = 3 ] && [ "$SCHED" != "12 2 * * 1-6" ] && { echo "waiting for data: a later run tries again"; exit 0; }
+          exit "$RC"

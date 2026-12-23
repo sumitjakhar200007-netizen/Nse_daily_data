@@ -1,0 +1,5 @@
+# market history, fetched from the paper-test-data branch at run time
+/ca_parsed.pkl
+/data/
+/tests/gemini_1216/
+__pycache__/
