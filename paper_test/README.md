@@ -7,6 +7,7 @@ about for the next session. The one question is **what it really costs to get in
 - `log/runs.csv`: what each run did. `log/ranks/`: the whole list for each evening. `log/SUMMARY.md`: prices so far, and the verdict at the end.
 - `RULES.md`: locked before the first pick, including the pass marks and the end date.
 - `run.sh`: one run. `run.sh compare 2026-12-23` repeats a logged evening from the data and checks that it gives the same picks.
+- `status.py`: one line on whether the test is healthy (`python3 paper_test/status.py`).
 - Runs by itself through `.github/workflows/paper_test.yml`, after the day's data arrives. The price history sits in the branch `paper-test-data`.
 
 Data: NSE's public daily files, the ban list and one-minute futures prices collected by this repo's other jobs.
