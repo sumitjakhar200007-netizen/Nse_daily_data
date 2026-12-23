@@ -5,10 +5,10 @@ permissions: { contents: read }
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.13" }
       - run: pip install -q requests
-      - run: python3 -I filings_probe.py --out-dir /tmp/out
+      - run: xargs -a symbols.txt python3 -I filings_probe2.py
