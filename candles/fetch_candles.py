@@ -27,3 +27,36 @@ if sys.argv[1:] == ["probe"]:
         if isinstance(c, list) and c: F.append(frame("INE002A01018", c))
     x = pd.concat(F).drop_duplicates("ts"); x["day"] = x.ts.str[:10]; x.to_parquet("out/probe.parquet", index=False)
     print(x.sort_values("ts").groupby("day").agg(n=("ts", "size"), first=("ts", "first"), last=("ts", "last"), o=("o", "first"), h=("h", "max"), l=("l", "min"), c=("c", "last"), v=("v", "sum")).to_string()); print(codes); sys.exit()
+# full run: newest month first, stop after 3 empty months in a row; 25 stocks a file, pushed as each file is finished
+import subprocess
+D = "data"; T0 = time.time(); ids = [x.strip() for x in open("candles/stocks.csv").read().split()[1:]]; log = {}
+def pack(x):
+    p = lambda k: (pd.to_numeric(x[k]) * 100).round().astype("int32"); o, h, l, c = p("o"), p("h"), p("l"), p("c")
+    return pd.DataFrame({"ISIN": x.ISIN.astype("category"), "t": (pd.to_datetime(x.ts.str[:16]).astype("datetime64[s]").astype("int64") // 60).astype("int32"), "o": o, "c": c, "hx": h - o.where(o > c, c), "lx": o.where(o < c, c) - l})   # paise; hx = high above the body, lx = low below it; t = IST minutes since 1970
+def push(msg):
+    for k in range(4):
+        if subprocess.run(f'cd {D} && git add -A && (git diff --cached --quiet || git commit -qm "{msg}") && git push -q origin HEAD:stock-candles-data', shell=True).returncode == 0: return
+        time.sleep(10)
+    sys.exit("PUSH FAILED")
+for n in range(0, len(ids), 25):
+    f = f"{D}/c{n // 25:02d}.parquet"
+    if os.path.exists(f): continue
+    if time.time() - T0 > 325 * 60: print("time is up, run again"); break
+    P = []
+    for i in ids[n:n + 25]:
+        F, empty, bad = [], 0, []
+        for a, b in reversed(list(months(os.environ.get("FIRST", "2022-01")))):
+            c = get(i, a.isoformat(), b.isoformat())
+            if isinstance(c, str):
+                bad.append([a.isoformat(), c[:120]])
+                if len(bad) >= 3 and not F: break
+                continue
+            empty = 0 if c else empty + 1
+            if c: F.append(frame(i, c))
+            elif empty >= 3: break
+        log[i] = dict(months=len(F), bad=bad)
+        if F: P.append(pd.concat(F).drop_duplicates("ts").sort_values("ts"))
+    if P:
+        x = pack(pd.concat(P, ignore_index=True)); x.to_parquet(f, compression="zstd", compression_level=15, index=False, use_dictionary=["ISIN"], column_encoding={k: "DELTA_BINARY_PACKED" for k in ("t", "o", "c", "hx", "lx")})
+    json.dump(dict(codes={str(k): v for k, v in codes.items()}, minutes=round((time.time() - T0) / 60), stocks=log), open(f"{D}/log_{n // 25:02d}.json", "w"), indent=0)
+    push(f"5-minute candles, part {n // 25}"); print(n + 25, "stocks", round((time.time() - T0) / 60), "min", codes, flush=True)
