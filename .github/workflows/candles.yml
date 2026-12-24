@@ -1,0 +1,22 @@
+name: stock-candles
+# Public market data only: 5-minute cash candles, kept as short-lived artifacts. Runs only on pushes to its own branch and never writes to the repository.
+on:
+  push:
+    branches: [stock-candles]
+    paths: ["candles/**", ".github/workflows/candles.yml"]
+permissions:
+  contents: read
+concurrency: { group: stock-candles, cancel-in-progress: false }
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install requests pandas pyarrow
+      - run: python3 candles/fetch_candles.py probe
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: candles-probe, path: out, retention-days: 3 }
