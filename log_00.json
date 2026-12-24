@@ -1,0 +1,122 @@
+{
+"codes": {
+"400": 3,
+"200": 1326
+},
+"minutes": 21,
+"stocks": {
+"INE001A01036": {
+"months": 0,
+"bad": [
+[
+"2026-12-01",
+"{\"status\":\"error\",\"errors\":[{\"errorCode\":\"UDAPI100011\",\"message\":\"Invalid Instrument key\",\"propertyPath\":null,\"invalidVa"
+],
+[
+"2026-11-01",
+"{\"status\":\"error\",\"errors\":[{\"errorCode\":\"UDAPI100011\",\"message\":\"Invalid Instrument key\",\"propertyPath\":null,\"invalidVa"
+],
+[
+"2026-10-01",
+"{\"status\":\"error\",\"errors\":[{\"errorCode\":\"UDAPI100011\",\"message\":\"Invalid Instrument key\",\"propertyPath\":null,\"invalidVa"
+]
+]
+},
+"INE007B01023": {
+"months": 60,
+"bad": []
+},
+"INE00E101023": {
+"months": 50,
+"bad": []
+},
+"INE00IN01015": {
+"months": 60,
+"bad": []
+},
+"INE00M901026": {
+"months": 29,
+"bad": []
+},
+"INE00OQ01016": {
+"months": 49,
+"bad": []
+},
+"INE010J01012": {
+"months": 60,
+"bad": []
+},
+"INE020801028": {
+"months": 60,
+"bad": []
+},
+"INE021O01019": {
+"months": 60,
+"bad": []
+},
+"INE023A01030": {
+"months": 60,
+"bad": []
+},
+"INE024L01027": {
+"months": 60,
+"bad": []
+},
+"INE027A01015": {
+"months": 60,
+"bad": []
+},
+"INE027H01010": {
+"months": 60,
+"bad": []
+},
+"INE02YR01019": {
+"months": 51,
+"bad": []
+},
+"INE030A01027": {
+"months": 60,
+"bad": []
+},
+"INE034A01011": {
+"months": 60,
+"bad": []
+},
+"INE036B01030": {
+"months": 60,
+"bad": []
+},
+"INE03JT01014": {
+"months": 32,
+"bad": []
+},
+"INE03Q201024": {
+"months": 60,
+"bad": []
+},
+"INE048G01026": {
+"months": 60,
+"bad": []
+},
+"INE050401020": {
+"months": 49,
+"bad": []
+},
+"INE050A01025": {
+"months": 60,
+"bad": []
+},
+"INE055S01018": {
+"months": 42,
+"bad": []
+},
+"INE058A01010": {
+"months": 60,
+"bad": []
+},
+"INE05CZ01011": {
+"months": 40,
+"bad": []
+}
+}
+}
