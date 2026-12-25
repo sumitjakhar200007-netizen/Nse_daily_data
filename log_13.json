@@ -1,0 +1,208 @@
+{
+"codes": {
+"200": 3000
+},
+"minutes": 47,
+"stocks": {
+"INE002A01018": {
+"months": 60,
+"bad": []
+},
+"INE003A01024": {
+"months": 60,
+"bad": []
+},
+"INE006I01046": {
+"months": 60,
+"bad": []
+},
+"INE009A01021": {
+"months": 60,
+"bad": []
+},
+"INE010B01027": {
+"months": 60,
+"bad": []
+},
+"INE016A01026": {
+"months": 60,
+"bad": []
+},
+"INE018A01030": {
+"months": 60,
+"bad": []
+},
+"INE018E01016": {
+"months": 60,
+"bad": []
+},
+"INE019A01038": {
+"months": 60,
+"bad": []
+},
+"INE020B01018": {
+"months": 60,
+"bad": []
+},
+"INE021A01026": {
+"months": 60,
+"bad": []
+},
+"INE022Q01020": {
+"months": 60,
+"bad": []
+},
+"INE028A01039": {
+"months": 60,
+"bad": []
+},
+"INE029A01011": {
+"months": 60,
+"bad": []
+},
+"INE038A01020": {
+"months": 60,
+"bad": []
+},
+"INE040A01034": {
+"months": 60,
+"bad": []
+},
+"INE044A01036": {
+"months": 60,
+"bad": []
+},
+"INE047A01021": {
+"months": 60,
+"bad": []
+},
+"INE053A01029": {
+"months": 60,
+"bad": []
+},
+"INE059A01026": {
+"months": 60,
+"bad": []
+},
+"INE062A01020": {
+"months": 60,
+"bad": []
+},
+"INE066A01021": {
+"months": 60,
+"bad": []
+},
+"INE070A01015": {
+"months": 60,
+"bad": []
+},
+"INE075A01022": {
+"months": 60,
+"bad": []
+},
+"INE089A01031": {
+"months": 60,
+"bad": []
+},
+"INE090A01021": {
+"months": 60,
+"bad": []
+},
+"INE092T01019": {
+"months": 60,
+"bad": []
+},
+"INE093I01010": {
+"months": 60,
+"bad": []
+},
+"INE094A01015": {
+"months": 60,
+"bad": []
+},
+"INE095A01012": {
+"months": 60,
+"bad": []
+},
+"INE101A01026": {
+"months": 60,
+"bad": []
+},
+"INE102D01028": {
+"months": 60,
+"bad": []
+},
+"INE114A01011": {
+"months": 60,
+"bad": []
+},
+"INE117A01022": {
+"months": 60,
+"bad": []
+},
+"INE121A01024": {
+"months": 60,
+"bad": []
+},
+"INE121J01017": {
+"months": 60,
+"bad": []
+},
+"INE127D01025": {
+"months": 60,
+"bad": []
+},
+"INE134E01011": {
+"months": 60,
+"bad": []
+},
+"INE139A01034": {
+"months": 60,
+"bad": []
+},
+"INE154A01025": {
+"months": 60,
+"bad": []
+},
+"INE155A01022": {
+"months": 60,
+"bad": []
+},
+"INE158A01026": {
+"months": 60,
+"bad": []
+},
+"INE169A01031": {
+"months": 60,
+"bad": []
+},
+"INE171A01029": {
+"months": 60,
+"bad": []
+},
+"INE176B01034": {
+"months": 60,
+"bad": []
+},
+"INE180A01020": {
+"months": 60,
+"bad": []
+},
+"INE192A01025": {
+"months": 60,
+"bad": []
+},
+"INE196A01026": {
+"months": 60,
+"bad": []
+},
+"INE205A01025": {
+"months": 60,
+"bad": []
+},
+"INE208A01029": {
+"months": 60,
+"bad": []
+}
+}
+}
