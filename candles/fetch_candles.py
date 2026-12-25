@@ -1,5 +1,5 @@
 """Public market data only: 5-minute NSE cash candles from Upstox's open historical-candle address, one month per request, one request at a time.
-stocks.csv: ISIN list. Run: python3 candles/fetch_candles.py [probe]. Env FIRST (default 2022-01), SHARD "i/n". Output: out/*.parquet (ISIN, ts, o, h, l, c, v), out/log.json"""
+stocks.csv: ISIN list, optionally "ISIN,first month,last month". Run: python3 candles/fetch_candles.py [probe]. Env FIRST (default 2022-01), SHARD "i/n". Output: out/*.parquet (ISIN, ts, o, h, l, c, v), out/log.json"""
 import os, sys, time, json, datetime as dt, requests, pandas as pd
 URL = "https://api.upstox.com/v3/historical-candle/NSE_EQ%7C{}/minutes/5/{}/{}"          # to, from
 GAP = .92                                                                              # seconds between requests: under 2,000 in 30 minutes
@@ -29,7 +29,7 @@ if sys.argv[1:] == ["probe"]:
     print(x.sort_values("ts").groupby("day").agg(n=("ts", "size"), first=("ts", "first"), last=("ts", "last"), o=("o", "first"), h=("h", "max"), l=("l", "min"), c=("c", "last"), v=("v", "sum")).to_string()); print(codes); sys.exit()
 # full run: newest month first, stop after 3 empty months in a row; 25 stocks a file, pushed as each file is finished
 import subprocess
-D = "data"; T0 = time.time(); ids = [x.strip() for x in open("candles/stocks.csv").read().split()[1:]]; log = {}
+D = "data"; T0 = time.time(); rows = [x.strip().split(",") for x in open("candles/stocks.csv").read().split()[1:]]; ids = [r[0] for r in rows]; span = {r[0]: r[1:] for r in rows if len(r) == 3}; log = {}
 def pack(x):
     p = lambda k: (pd.to_numeric(x[k]) * 100).round().astype("int32"); o, h, l, c = p("o"), p("h"), p("l"), p("c")
     return pd.DataFrame({"ISIN": x.ISIN.astype("category"), "t": (pd.to_datetime(x.ts.str[:16]).astype("datetime64[s]").astype("int64") // 60).astype("int32"), "o": o, "c": c, "hx": h - o.where(o > c, c), "lx": o.where(o < c, c) - l})   # paise; hx = high above the body, lx = low below it; t = IST minutes since 1970
@@ -45,7 +45,8 @@ for n in range(0, len(ids), 25):
     P = []
     for i in ids[n:n + 25]:
         F, empty, bad = [], 0, []
-        for a, b in reversed(list(months(os.environ.get("FIRST", "2022-01")))):
+        f0, l0 = span.get(i, [os.environ.get("FIRST", "2022-01"), "9999-12"])
+        for a, b in reversed([m for m in months(f0) if m[0].isoformat()[:7] <= l0]):
             c = get(i, a.isoformat(), b.isoformat())
             if isinstance(c, str):
                 bad.append([a.isoformat(), c[:120]])
