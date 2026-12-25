@@ -1,0 +1,1015 @@
+{
+"codes": {
+"200": 9756,
+"400": 18
+},
+"minutes": 152,
+"stocks": {
+"INE002A01018": {
+"months": 60,
+"bad": []
+},
+"INE003A01024": {
+"months": 60,
+"bad": []
+},
+"INE006I01046": {
+"months": 60,
+"bad": []
+},
+"INE009A01021": {
+"months": 60,
+"bad": []
+},
+"INE010B01027": {
+"months": 60,
+"bad": []
+},
+"INE016A01026": {
+"months": 60,
+"bad": []
+},
+"INE018A01030": {
+"months": 60,
+"bad": []
+},
+"INE018E01016": {
+"months": 60,
+"bad": []
+},
+"INE019A01038": {
+"months": 60,
+"bad": []
+},
+"INE020B01018": {
+"months": 60,
+"bad": []
+},
+"INE021A01026": {
+"months": 60,
+"bad": []
+},
+"INE022Q01020": {
+"months": 60,
+"bad": []
+},
+"INE028A01039": {
+"months": 60,
+"bad": []
+},
+"INE029A01011": {
+"months": 60,
+"bad": []
+},
+"INE038A01020": {
+"months": 60,
+"bad": []
+},
+"INE040A01034": {
+"months": 60,
+"bad": []
+},
+"INE044A01036": {
+"months": 60,
+"bad": []
+},
+"INE047A01021": {
+"months": 60,
+"bad": []
+},
+"INE053A01029": {
+"months": 60,
+"bad": []
+},
+"INE059A01026": {
+"months": 60,
+"bad": []
+},
+"INE062A01020": {
+"months": 60,
+"bad": []
+},
+"INE066A01021": {
+"months": 60,
+"bad": []
+},
+"INE070A01015": {
+"months": 60,
+"bad": []
+},
+"INE075A01022": {
+"months": 60,
+"bad": []
+},
+"INE089A01031": {
+"months": 60,
+"bad": []
+},
+"INE090A01021": {
+"months": 60,
+"bad": []
+},
+"INE092T01019": {
+"months": 60,
+"bad": []
+},
+"INE093I01010": {
+"months": 60,
+"bad": []
+},
+"INE094A01015": {
+"months": 60,
+"bad": []
+},
+"INE095A01012": {
+"months": 60,
+"bad": []
+},
+"INE101A01026": {
+"months": 60,
+"bad": []
+},
+"INE102D01028": {
+"months": 60,
+"bad": []
+},
+"INE114A01011": {
+"months": 60,
+"bad": []
+},
+"INE117A01022": {
+"months": 60,
+"bad": []
+},
+"INE121A01024": {
+"months": 60,
+"bad": []
+},
+"INE121J01017": {
+"months": 60,
+"bad": []
+},
+"INE127D01025": {
+"months": 60,
+"bad": []
+},
+"INE134E01011": {
+"months": 60,
+"bad": []
+},
+"INE139A01034": {
+"months": 60,
+"bad": []
+},
+"INE154A01025": {
+"months": 60,
+"bad": []
+},
+"INE155A01022": {
+"months": 60,
+"bad": []
+},
+"INE158A01026": {
+"months": 60,
+"bad": []
+},
+"INE169A01031": {
+"months": 60,
+"bad": []
+},
+"INE171A01029": {
+"months": 60,
+"bad": []
+},
+"INE176B01034": {
+"months": 60,
+"bad": []
+},
+"INE180A01020": {
+"months": 60,
+"bad": []
+},
+"INE192A01025": {
+"months": 60,
+"bad": []
+},
+"INE196A01026": {
+"months": 60,
+"bad": []
+},
+"INE205A01025": {
+"months": 60,
+"bad": []
+},
+"INE208A01029": {
+"months": 60,
+"bad": []
+},
+"INE213A01029": {
+"months": 60,
+"bad": []
+},
+"INE214T01019": {
+"months": 60,
+"bad": []
+},
+"INE216A01030": {
+"months": 60,
+"bad": []
+},
+"INE237A01036": {
+"months": 60,
+"bad": []
+},
+"INE239A01024": {
+"months": 60,
+"bad": []
+},
+"INE242A01010": {
+"months": 60,
+"bad": []
+},
+"INE257A01026": {
+"months": 60,
+"bad": []
+},
+"INE259A01022": {
+"months": 60,
+"bad": []
+},
+"INE262H01021": {
+"months": 60,
+"bad": []
+},
+"INE263A01024": {
+"months": 60,
+"bad": []
+},
+"INE280A01028": {
+"months": 60,
+"bad": []
+},
+"INE296A01032": {
+"months": 60,
+"bad": []
+},
+"INE298A01020": {
+"months": 60,
+"bad": []
+},
+"INE318A01026": {
+"months": 60,
+"bad": []
+},
+"INE323A01034": {
+"months": 60,
+"bad": []
+},
+"INE376G01013": {
+"months": 60,
+"bad": []
+},
+"INE397D01024": {
+"months": 60,
+"bad": []
+},
+"INE406A01037": {
+"months": 60,
+"bad": []
+},
+"INE423A01024": {
+"months": 60,
+"bad": []
+},
+"INE437A01024": {
+"months": 60,
+"bad": []
+},
+"INE465A01025": {
+"months": 60,
+"bad": []
+},
+"INE467B01029": {
+"months": 60,
+"bad": []
+},
+"INE476A01022": {
+"months": 60,
+"bad": []
+},
+"INE481G01011": {
+"months": 60,
+"bad": []
+},
+"INE484J01027": {
+"months": 60,
+"bad": []
+},
+"INE491A01021": {
+"months": 60,
+"bad": []
+},
+"INE498L01015": {
+"months": 60,
+"bad": []
+},
+"INE522F01014": {
+"months": 60,
+"bad": []
+},
+"INE545U01014": {
+"months": 60,
+"bad": []
+},
+"INE584A01023": {
+"months": 60,
+"bad": []
+},
+"INE585B01010": {
+"months": 60,
+"bad": []
+},
+"INE591G01025": {
+"months": 60,
+"bad": []
+},
+"INE603J01030": {
+"months": 60,
+"bad": []
+},
+"INE628A01036": {
+"months": 60,
+"bad": []
+},
+"INE646L01027": {
+"months": 60,
+"bad": []
+},
+"INE647A01010": {
+"months": 60,
+"bad": []
+},
+"INE669C01036": {
+"months": 60,
+"bad": []
+},
+"INE669E01016": {
+"months": 60,
+"bad": []
+},
+"INE674K01013": {
+"months": 60,
+"bad": []
+},
+"INE685A01028": {
+"months": 60,
+"bad": []
+},
+"INE726G01019": {
+"months": 60,
+"bad": []
+},
+"INE733E01010": {
+"months": 60,
+"bad": []
+},
+"INE742F01042": {
+"months": 60,
+"bad": []
+},
+"INE745G01043": {
+"months": 60,
+"bad": []
+},
+"INE749A01030": {
+"months": 60,
+"bad": []
+},
+"INE761H01022": {
+"months": 60,
+"bad": []
+},
+"INE765G01017": {
+"months": 60,
+"bad": []
+},
+"INE775A01035": {
+"months": 60,
+"bad": []
+},
+"INE776C01039": {
+"months": 60,
+"bad": []
+},
+"INE795G01014": {
+"months": 60,
+"bad": []
+},
+"INE797F01020": {
+"months": 60,
+"bad": []
+},
+"INE849A01020": {
+"months": 60,
+"bad": []
+},
+"INE860A01027": {
+"months": 60,
+"bad": []
+},
+"INE881D01027": {
+"months": 60,
+"bad": []
+},
+"INE917I01010": {
+"months": 60,
+"bad": []
+},
+"INE918I01026": {
+"months": 60,
+"bad": []
+},
+"INE935A01035": {
+"months": 60,
+"bad": []
+},
+"INE935N01020": {
+"months": 60,
+"bad": []
+},
+"INE947Q01028": {
+"months": 60,
+"bad": []
+},
+"INE949L01017": {
+"months": 60,
+"bad": []
+},
+"INE976G01028": {
+"months": 60,
+"bad": []
+},
+"INE00R701025": {
+"months": 57,
+"bad": []
+},
+"INE302A01020": {
+"months": 56,
+"bad": []
+},
+"INE148I01020": {
+"months": 55,
+"bad": []
+},
+"INE398R01022": {
+"months": 52,
+"bad": []
+},
+"INE335Y01020": {
+"months": 51,
+"bad": []
+},
+"INE721A01047": {
+"months": 51,
+"bad": []
+},
+"INE203G01027": {
+"months": 48,
+"bad": []
+},
+"INE092A01019": {
+"months": 46,
+"bad": []
+},
+"INE101D01020": {
+"months": 45,
+"bad": []
+},
+"INE647O01011": {
+"months": 45,
+"bad": []
+},
+"INE002S01010": {
+"months": 44,
+"bad": []
+},
+"INE012A01025": {
+"months": 44,
+"bad": []
+},
+"INE140A01024": {
+"months": 0,
+"bad": [
+[
+"2025-08-01",
+"{\"status\":\"error\",\"errors\":[{\"errorCode\":\"UDAPI100011\",\"message\":\"Invalid Instrument key\",\"propertyPath\":null,\"invalidVa"
+],
+[
+"2025-07-01",
+"{\"status\":\"error\",\"errors\":[{\"errorCode\":\"UDAPI100011\",\"message\":\"Invalid Instrument key\",\"propertyPath\":null,\"invalidVa"
+],
+[
+"2025-06-01",
+"{\"status\":\"error\",\"errors\":[{\"errorCode\":\"UDAPI100011\",\"message\":\"Invalid Instrument key\",\"propertyPath\":null,\"invalidVa"
+]
+]
+},
+"INE151A01013": {
+"months": 44,
+"bad": []
+},
+"INE531E01026": {
+"months": 44,
+"bad": []
+},
+"INE769A01020": {
+"months": 44,
+"bad": []
+},
+"INE774D01024": {
+"months": 44,
+"bad": []
+},
+"INE836A01035": {
+"months": 44,
+"bad": []
+},
+"INE042A01014": {
+"months": 42,
+"bad": []
+},
+"INE288B01029": {
+"months": 42,
+"bad": []
+},
+"INE883A01011": {
+"months": 42,
+"bad": []
+},
+"INE463A01038": {
+"months": 41,
+"bad": []
+},
+"INE010V01017": {
+"months": 40,
+"bad": []
+},
+"INE823G01014": {
+"months": 40,
+"bad": []
+},
+"INE100A01010": {
+"months": 39,
+"bad": []
+},
+"INE112L01020": {
+"months": 39,
+"bad": []
+},
+"INE113A01013": {
+"months": 39,
+"bad": []
+},
+"INE358A01014": {
+"months": 39,
+"bad": []
+},
+"INE424H01027": {
+"months": 39,
+"bad": []
+},
+"INE477A01020": {
+"months": 39,
+"bad": []
+},
+"INE571A01038": {
+"months": 39,
+"bad": []
+},
+"INE600L01024": {
+"months": 39,
+"bad": []
+},
+"INE686F01025": {
+"months": 39,
+"bad": []
+},
+"INE844O01030": {
+"months": 39,
+"bad": []
+},
+"INE043D01016": {
+"months": 0,
+"bad": [
+[
+"2024-11-01",
+"{\"status\":\"error\",\"errors\":[{\"errorCode\":\"UDAPI100011\",\"message\":\"Invalid Instrument key\",\"propertyPath\":null,\"invalidVa"
+],
+[
+"2024-10-01",
+"{\"status\":\"error\",\"errors\":[{\"errorCode\":\"UDAPI100011\",\"message\":\"Invalid Instrument key\",\"propertyPath\":null,\"invalidVa"
+],
+[
+"2024-09-01",
+"{\"status\":\"error\",\"errors\":[{\"errorCode\":\"UDAPI100011\",\"message\":\"Invalid Instrument key\",\"propertyPath\":null,\"invalidVa"
+]
+]
+},
+"INE119A01028": {
+"months": 35,
+"bad": []
+},
+"INE383A01012": {
+"months": 33,
+"bad": []
+},
+"INE256A01028": {
+"months": 31,
+"bad": []
+},
+"INE04I401011": {
+"months": 28,
+"bad": []
+},
+"INE053F01010": {
+"months": 28,
+"bad": []
+},
+"INE073K01018": {
+"months": 28,
+"bad": []
+},
+"INE0J1Y01017": {
+"months": 28,
+"bad": []
+},
+"INE118H01025": {
+"months": 28,
+"bad": []
+},
+"INE121E01018": {
+"months": 28,
+"bad": []
+},
+"INE148O01028": {
+"months": 28,
+"bad": []
+},
+"INE192R01011": {
+"months": 28,
+"bad": []
+},
+"INE195A01028": {
+"months": 28,
+"bad": []
+},
+"INE274J01014": {
+"months": 28,
+"bad": []
+},
+"INE303R01014": {
+"months": 28,
+"bad": []
+},
+"INE364U01010": {
+"months": 28,
+"bad": []
+},
+"INE388Y01029": {
+"months": 28,
+"bad": []
+},
+"INE417T01026": {
+"months": 28,
+"bad": []
+},
+"INE528G01035": {
+"months": 28,
+"bad": []
+},
+"INE562A01011": {
+"months": 28,
+"bad": []
+},
+"INE596I01020": {
+"months": 28,
+"bad": []
+},
+"INE670K01029": {
+"months": 28,
+"bad": []
+},
+"INE692A01016": {
+"months": 28,
+"bad": []
+},
+"INE702C01027": {
+"months": 28,
+"bad": []
+},
+"INE732I01021": {
+"months": 28,
+"bad": []
+},
+"INE736A01011": {
+"months": 28,
+"bad": []
+},
+"INE758E01017": {
+"months": 28,
+"bad": []
+},
+"INE758T01015": {
+"months": 28,
+"bad": []
+},
+"INE811K01011": {
+"months": 28,
+"bad": []
+},
+"INE848E01016": {
+"months": 28,
+"bad": []
+},
+"INE878B01027": {
+"months": 28,
+"bad": []
+},
+"INE982J01020": {
+"months": 28,
+"bad": []
+},
+"INE124G01033": {
+"months": 27,
+"bad": []
+},
+"INE211B01039": {
+"months": 26,
+"bad": []
+},
+"INE202E01016": {
+"months": 25,
+"bad": []
+},
+"INE619A01035": {
+"months": 25,
+"bad": []
+},
+"INE066P01011": {
+"months": 24,
+"bad": []
+},
+"INE572E01012": {
+"months": 24,
+"bad": []
+},
+"INE061F01013": {
+"months": 22,
+"bad": []
+},
+"INE171Z01026": {
+"months": 22,
+"bad": []
+},
+"INE249Z01020": {
+"months": 22,
+"bad": []
+},
+"INE472A01039": {
+"months": 22,
+"bad": []
+},
+"INE634S01028": {
+"months": 22,
+"bad": []
+},
+"INE031A01017": {
+"months": 21,
+"bad": []
+},
+"INE371P01015": {
+"months": 21,
+"bad": []
+},
+"INE457L01029": {
+"months": 21,
+"bad": []
+},
+"INE001A01036": {
+"months": 0,
+"bad": [
+[
+"2023-08-01",
+"{\"status\":\"error\",\"errors\":[{\"errorCode\":\"UDAPI100011\",\"message\":\"Invalid Instrument key\",\"propertyPath\":null,\"invalidVa"
+],
+[
+"2023-07-01",
+"{\"status\":\"error\",\"errors\":[{\"errorCode\":\"UDAPI100011\",\"message\":\"Invalid Instrument key\",\"propertyPath\":null,\"invalidVa"
+],
+[
+"2023-06-01",
+"{\"status\":\"error\",\"errors\":[{\"errorCode\":\"UDAPI100011\",\"message\":\"Invalid Instrument key\",\"propertyPath\":null,\"invalidVa"
+]
+]
+},
+"INE306R01017": {
+"months": 20,
+"bad": []
+},
+"INE040H01021": {
+"months": 19,
+"bad": []
+},
+"INE855B01025": {
+"months": 19,
+"bad": []
+},
+"INE142M01025": {
+"months": 18,
+"bad": []
+},
+"INE136B01020": {
+"months": 17,
+"bad": []
+},
+"INE548A01028": {
+"months": 17,
+"bad": []
+},
+"INE684F01012": {
+"months": 16,
+"bad": []
+},
+"INE00H001014": {
+"months": 15,
+"bad": []
+},
+"INE0BS701011": {
+"months": 15,
+"bad": []
+},
+"INE0DK501011": {
+"months": 15,
+"bad": []
+},
+"INE377N01017": {
+"months": 15,
+"bad": []
+},
+"INE530B01024": {
+"months": 15,
+"bad": []
+},
+"INE531F01023": {
+"months": 15,
+"bad": []
+},
+"INE615H01020": {
+"months": 14,
+"bad": []
+},
+"INE002L01015": {
+"months": 13,
+"bad": []
+},
+"INE399L01023": {
+"months": 13,
+"bad": []
+},
+"INE486A01021": {
+"months": 13,
+"bad": []
+},
+"INE511C01022": {
+"months": 13,
+"bad": []
+},
+"INE721A01013": {
+"months": 0,
+"bad": [
+[
+"2023-01-01",
+"{\"status\":\"error\",\"errors\":[{\"errorCode\":\"UDAPI100011\",\"message\":\"Invalid Instrument key\",\"propertyPath\":null,\"invalidVa"
+],
+[
+"2022-12-01",
+"{\"status\":\"error\",\"errors\":[{\"errorCode\":\"UDAPI100011\",\"message\":\"Invalid Instrument key\",\"propertyPath\":null,\"invalidVa"
+],
+[
+"2022-11-01",
+"{\"status\":\"error\",\"errors\":[{\"errorCode\":\"UDAPI100011\",\"message\":\"Invalid Instrument key\",\"propertyPath\":null,\"invalidVa"
+]
+]
+},
+"INE821I01022": {
+"months": 13,
+"bad": []
+},
+"INE018I01017": {
+"months": 0,
+"bad": [
+[
+"2022-12-01",
+"{\"status\":\"error\",\"errors\":[{\"errorCode\":\"UDAPI100011\",\"message\":\"Invalid Instrument key\",\"propertyPath\":null,\"invalidVa"
+],
+[
+"2022-11-01",
+"{\"status\":\"error\",\"errors\":[{\"errorCode\":\"UDAPI100011\",\"message\":\"Invalid Instrument key\",\"propertyPath\":null,\"invalidVa"
+],
+[
+"2022-10-01",
+"{\"status\":\"error\",\"errors\":[{\"errorCode\":\"UDAPI100011\",\"message\":\"Invalid Instrument key\",\"propertyPath\":null,\"invalidVa"
+]
+]
+},
+"INE246F01010": {
+"months": 0,
+"bad": [
+[
+"2022-12-01",
+"{\"status\":\"error\",\"errors\":[{\"errorCode\":\"UDAPI100011\",\"message\":\"Invalid Instrument key\",\"propertyPath\":null,\"invalidVa"
+],
+[
+"2022-11-01",
+"{\"status\":\"error\",\"errors\":[{\"errorCode\":\"UDAPI100011\",\"message\":\"Invalid Instrument key\",\"propertyPath\":null,\"invalidVa"
+],
+[
+"2022-10-01",
+"{\"status\":\"error\",\"errors\":[{\"errorCode\":\"UDAPI100011\",\"message\":\"Invalid Instrument key\",\"propertyPath\":null,\"invalidVa"
+]
+]
+},
+"INE01EA01019": {
+"months": 11,
+"bad": []
+},
+"INE260B01028": {
+"months": 11,
+"bad": []
+},
+"INE338I01027": {
+"months": 11,
+"bad": []
+},
+"INE451A01017": {
+"months": 11,
+"bad": []
+},
+"INE704P01025": {
+"months": 11,
+"bad": []
+},
+"INE814H01029": {
+"months": 11,
+"bad": []
+},
+"INE200A01026": {
+"months": 10,
+"bad": []
+},
+"INE944F01028": {
+"months": 10,
+"bad": []
+},
+"INE0LEZ01016": {
+"months": 7,
+"bad": []
+},
+"INE901L01018": {
+"months": 7,
+"bad": []
+},
+"INE939A01011": {
+"months": 7,
+"bad": []
+},
+"INE463V01026": {
+"months": 6,
+"bad": []
+},
+"INE551W01018": {
+"months": 6,
+"bad": []
+},
+"INE036D01028": {
+"months": 5,
+"bad": []
+},
+"INE0DYJ01015": {
+"months": 5,
+"bad": []
+},
+"INE0IX101010": {
+"months": 5,
+"bad": []
+},
+"INE182A01018": {
+"months": 5,
+"bad": []
+},
+"INE00FF01025": {
+"months": 4,
+"bad": []
+}
+}
+}
