@@ -606,5 +606,157 @@
    "value",
    "footnote"
   ]
+ },
+ "2017q1": {
+  "zip_bytes": 92433981,
+  "zip_sha256": "ffb6989983c4c9f87e2f39166b20e4a21f024f0fe1adccc199e08da5fc94a915",
+  "num_rows_in": 3095513,
+  "num_rows_kept": 410007,
+  "filings_kept": 5964,
+  "num_columns": [
+   "adsh",
+   "tag",
+   "version",
+   "ddate",
+   "qtrs",
+   "uom",
+   "segments",
+   "coreg",
+   "value",
+   "footnote"
+  ]
+ },
+ "2017q2": {
+  "zip_bytes": 71429748,
+  "zip_sha256": "63a590d7deaac8f82d22f08cb2ada46f199341ecc7e7a8a0a7d6a181cec1d53b",
+  "num_rows_in": 2321869,
+  "num_rows_kept": 305649,
+  "filings_kept": 6826,
+  "num_columns": [
+   "adsh",
+   "tag",
+   "version",
+   "ddate",
+   "qtrs",
+   "uom",
+   "segments",
+   "coreg",
+   "value",
+   "footnote"
+  ]
+ },
+ "2017q3": {
+  "zip_bytes": 74356472,
+  "zip_sha256": "5aa58d799c4fb3f5f98974eb713696d1aebe747a01a794e7ac58517631b5735d",
+  "num_rows_in": 2475254,
+  "num_rows_kept": 348931,
+  "filings_kept": 6292,
+  "num_columns": [
+   "adsh",
+   "tag",
+   "version",
+   "ddate",
+   "qtrs",
+   "uom",
+   "segments",
+   "coreg",
+   "value",
+   "footnote"
+  ]
+ },
+ "2017q4": {
+  "zip_bytes": 76051784,
+  "zip_sha256": "be03bfd71f356a7f53d82a40ee907bb51aec4f61d6ce97f059f2df785bc37658",
+  "num_rows_in": 2518948,
+  "num_rows_kept": 355170,
+  "filings_kept": 6341,
+  "num_columns": [
+   "adsh",
+   "tag",
+   "version",
+   "ddate",
+   "qtrs",
+   "uom",
+   "segments",
+   "coreg",
+   "value",
+   "footnote"
+  ]
+ },
+ "2018q1": {
+  "zip_bytes": 93176693,
+  "zip_sha256": "f7f0083d28779ff373cd097ded88d5408eae9cc178f89014ca3ed8b24dc84185",
+  "num_rows_in": 3033024,
+  "num_rows_kept": 387447,
+  "filings_kept": 5493,
+  "num_columns": [
+   "adsh",
+   "tag",
+   "version",
+   "ddate",
+   "qtrs",
+   "uom",
+   "segments",
+   "coreg",
+   "value",
+   "footnote"
+  ]
+ },
+ "2018q2": {
+  "zip_bytes": 91972487,
+  "zip_sha256": "99daaf8af1fb1ba94b100613536d9dbee5e9a356f0736190963a3a68af623d54",
+  "num_rows_in": 2663988,
+  "num_rows_kept": 318150,
+  "filings_kept": 6841,
+  "num_columns": [
+   "adsh",
+   "tag",
+   "version",
+   "ddate",
+   "qtrs",
+   "uom",
+   "segments",
+   "coreg",
+   "value",
+   "footnote"
+  ]
+ },
+ "2018q3": {
+  "zip_bytes": 87202498,
+  "zip_sha256": "30030056223c456d5cb7a42722ffa990345fda12deb5cfff723b1ae47dc9bf8d",
+  "num_rows_in": 2629893,
+  "num_rows_kept": 350256,
+  "filings_kept": 6139,
+  "num_columns": [
+   "adsh",
+   "tag",
+   "version",
+   "ddate",
+   "qtrs",
+   "uom",
+   "segments",
+   "coreg",
+   "value",
+   "footnote"
+  ]
+ },
+ "2018q4": {
+  "zip_bytes": 62895777,
+  "zip_sha256": "ecc103d0979dacdf6cfcc7f0b2273f7b6046c41a3aa7f2e2aacfb8ccd45bc122",
+  "num_rows_in": 2681097,
+  "num_rows_kept": 354373,
+  "filings_kept": 6143,
+  "num_columns": [
+   "adsh",
+   "tag",
+   "version",
+   "ddate",
+   "qtrs",
+   "uom",
+   "segments",
+   "coreg",
+   "value",
+   "footnote"
+  ]
  }
 }
