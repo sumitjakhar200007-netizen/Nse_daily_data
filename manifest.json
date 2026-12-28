@@ -1,0 +1,154 @@
+{
+ "2009q1": {
+  "zip_bytes": 13540,
+  "zip_sha256": "181327faaa37c2a3b47cb6727004960b762954d908697b252d12bea245b9d26e",
+  "num_rows_in": 0,
+  "num_rows_kept": 0,
+  "filings_kept": 0,
+  "num_columns": [
+   "adsh",
+   "tag",
+   "version",
+   "ddate",
+   "qtrs",
+   "uom",
+   "segments",
+   "coreg",
+   "value",
+   "footnote"
+  ]
+ },
+ "2009q2": {
+  "zip_bytes": 144894,
+  "zip_sha256": "09d38a3fdea044be2728488ecb000fef8b5220fda805c601d2337afd1da333a8",
+  "num_rows_in": 3999,
+  "num_rows_kept": 886,
+  "filings_kept": 20,
+  "num_columns": [
+   "adsh",
+   "tag",
+   "version",
+   "ddate",
+   "qtrs",
+   "uom",
+   "segments",
+   "coreg",
+   "value",
+   "footnote"
+  ]
+ },
+ "2009q3": {
+  "zip_bytes": 3544077,
+  "zip_sha256": "dca07de82a7c40d28108cd3ba4fbce4225a9c5bd2bd9deea7167ff4992c8ddfa",
+  "num_rows_in": 126650,
+  "num_rows_kept": 29010,
+  "filings_kept": 430,
+  "num_columns": [
+   "adsh",
+   "tag",
+   "version",
+   "ddate",
+   "qtrs",
+   "uom",
+   "segments",
+   "coreg",
+   "value",
+   "footnote"
+  ]
+ },
+ "2009q4": {
+  "zip_bytes": 4050938,
+  "zip_sha256": "ad23b114ecb430c3a05ee2f2be799e966a67591ef098c44311b2f1f632d3ea82",
+  "num_rows_in": 146335,
+  "num_rows_kept": 31762,
+  "filings_kept": 474,
+  "num_columns": [
+   "adsh",
+   "tag",
+   "version",
+   "ddate",
+   "qtrs",
+   "uom",
+   "segments",
+   "coreg",
+   "value",
+   "footnote"
+  ]
+ },
+ "2010q1": {
+  "zip_bytes": 5311282,
+  "zip_sha256": "2a4db2340ab1662d5135d7e17be1a58352c5959017350f0ef2174135f9996125",
+  "num_rows_in": 194741,
+  "num_rows_kept": 30653,
+  "filings_kept": 478,
+  "num_columns": [
+   "adsh",
+   "tag",
+   "version",
+   "ddate",
+   "qtrs",
+   "uom",
+   "segments",
+   "coreg",
+   "value",
+   "footnote"
+  ]
+ },
+ "2010q2": {
+  "zip_bytes": 3994236,
+  "zip_sha256": "25f416b020fd3e62a67dbf8c6522c9f239e716099b61cf5d05a59a91ffdef1f1",
+  "num_rows_in": 136044,
+  "num_rows_kept": 24751,
+  "filings_kept": 478,
+  "num_columns": [
+   "adsh",
+   "tag",
+   "version",
+   "ddate",
+   "qtrs",
+   "uom",
+   "segments",
+   "coreg",
+   "value",
+   "footnote"
+  ]
+ },
+ "2010q3": {
+  "zip_bytes": 13745950,
+  "zip_sha256": "52014faf614ca0d7b8040e364f5b3e99f28d5e96b711aa922b490056e2c1d7b5",
+  "num_rows_in": 480612,
+  "num_rows_kept": 90484,
+  "filings_kept": 1368,
+  "num_columns": [
+   "adsh",
+   "tag",
+   "version",
+   "ddate",
+   "qtrs",
+   "uom",
+   "segments",
+   "coreg",
+   "value",
+   "footnote"
+  ]
+ },
+ "2010q4": {
+  "zip_bytes": 14679781,
+  "zip_sha256": "3dc43a8559cba9e1a9bb5a283a99e1fdfd2b0eaa7a9460887d5b4c70d69cef63",
+  "num_rows_in": 511508,
+  "num_rows_kept": 95482,
+  "filings_kept": 1438,
+  "num_columns": [
+   "adsh",
+   "tag",
+   "version",
+   "ddate",
+   "qtrs",
+   "uom",
+   "segments",
+   "coreg",
+   "value",
+   "footnote"
+  ]
+ }
+}
