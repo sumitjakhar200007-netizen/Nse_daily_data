@@ -1,9 +1,9 @@
 {
- "run": "2026-12-28 13:01 IST",
- "futures": "2026-12-24",
- "ban": "2026-12-28",
- "fills": "2026-12-24",
+ "run": "2026-12-29 05:02 IST",
+ "futures": "2026-12-28",
+ "ban": "2026-12-29",
+ "fills": "2026-12-28",
  "notes": [
-  "one-minute prices: 300 added, 300 incomplete (asked again next time), 0 missing"
+  "one-minute prices: 518 added, 317 incomplete (asked again next time), 0 missing"
  ]
 }
