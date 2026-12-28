@@ -1,0 +1,25 @@
+name: sec-filings
+# One-off download of public US filings data (SEC financial statement data sets, Ken French library).
+# Runs only on pushes to its own branch; writes only to the branch sec-filings-data.
+on:
+  push:
+    branches: [sec-filings]
+    paths: ["sec/**", ".github/workflows/sec.yml"]
+permissions:
+  contents: write
+concurrency: { group: sec-filings, cancel-in-progress: false }
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install requests pandas pyarrow
+      - name: Data branch
+        run: |
+          U="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
+          git clone -q --depth 1 -b sec-filings-data "$U" data || { git init -q -b sec-filings-data data; git -C data remote add origin "$U"; }
+          git -C data config user.name "nse-data-bot"; git -C data config user.email "actions@users.noreply.github.com"
+      - run: python3 sec/fetch_sec.py
