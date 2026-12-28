@@ -1,6 +1,6 @@
 """One-off: SEC Financial Statement Data Sets, 2009Q1 on, kept as filed (point in time).
 Keeps 10-K / 10-Q family filings and the tags below, whole-company rows only. Resumable."""
-import io, json, os, subprocess, sys, time, zipfile, hashlib
+import io, json, os, re, subprocess, sys, time, zipfile, hashlib, warnings
 import pandas as pd, requests
 
 CONTACT = os.environ.get("SEC_CONTACT", "").strip()   # private repo setting; sent to the SEC only, never printed or saved
@@ -79,14 +79,19 @@ for n, q in enumerate(quarters):
     extra = [c for c in sub.columns if "float" in c.lower()]
     sub = sub[sub.form.fillna("").str.startswith("10-")][[c for c in SUB + extra if c in sub.columns]]
     ok = set(sub.adsh); parts = []; total = 0; cols = None
+    # a row with too many fields is broken at the source: it is left out and counted, never guessed at
+    bad = []; warnings.simplefilter("always"); warnings.showwarning = lambda m, *k, **w: bad.append(str(m))
     for ch in pd.read_csv(z.open("num.txt"), sep="\t", dtype=str, quoting=3, chunksize=1_000_000,
-                          encoding="utf-8", encoding_errors="replace"):
+                          encoding="utf-8", encoding_errors="replace", on_bad_lines="warn"):
         cols = list(ch.columns); total += len(ch)
         m = ch.adsh.isin(ok) & ch.tag.isin(TAGS)
         for c in ("coreg", "segments"):
             if c in ch.columns: m &= ch[c].isna()
         parts.append(ch.loc[m, ["adsh", "tag", "ddate", "qtrs", "uom", "value"]])
     num = pd.concat(parts, ignore_index=True)
+    lines = [x for b in bad for x in re.findall(r"line (\d+): expected (\d+) fields, saw (\d+)", b.replace("Skipping line", "line"))]
+    if bad: print("BROKEN ROWS", q, len(bad), lines[:20], flush=True)
+    if len(lines) > 100: sys.exit(f"{q}: too many broken rows ({len(lines)})")
     num["value"] = pd.to_numeric(num.value, errors="coerce")
     num = num.dropna(subset=["value"])
     for c in ("ddate", "qtrs"): num[c] = pd.to_numeric(num[c], errors="coerce").astype("Int32")
@@ -94,10 +99,10 @@ for n, q in enumerate(quarters):
     sub.to_parquet(f"{OUT}/sub_{q}.parquet", compression="zstd", index=False)
     num.to_parquet(f"{OUT}/num_{q}.parquet", compression="zstd", index=False)
     man[q] = {"zip_bytes": len(r.content), "zip_sha256": hashlib.sha256(r.content).hexdigest(),
-              "num_rows_in": total, "num_rows_kept": len(num), "filings_kept": len(sub), "num_columns": cols}
+              "num_rows_in": total, "num_rows_kept": len(num), "filings_kept": len(sub), "num_columns": cols, "broken_rows": lines}
     json.dump(man, open(mf, "w"), indent=1)
     print(q, man[q]["zip_bytes"], total, len(num), len(sub), flush=True)
-    if n % 8 == 7: push(f"filings to {q}")
+    if n % 4 == 3: push(f"filings to {q}")
     time.sleep(1)
 
 r = get("https://www.sec.gov/files/company_tickers_exchange.json")
