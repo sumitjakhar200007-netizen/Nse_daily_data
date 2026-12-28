@@ -3,7 +3,10 @@ Keeps 10-K / 10-Q family filings and the tags below, whole-company rows only. Re
 import io, json, os, subprocess, sys, time, zipfile, hashlib
 import pandas as pd, requests
 
-UA = {"User-Agent": "filings-research-client/1.0", "Accept-Encoding": "gzip, deflate"}
+CONTACT = os.environ.get("SEC_CONTACT", "").strip()   # private repo setting; sent to the SEC only, never printed or saved
+if "@" not in CONTACT: sys.exit("SEC_CONTACT is missing or not an email")
+SEC_UA = {"User-Agent": "filings research " + CONTACT, "Accept-Encoding": "gzip, deflate"}
+GEN_UA = {"User-Agent": "filings-research-client/1.0"}
 OUT = "data/sec"; os.makedirs(OUT, exist_ok=True); os.makedirs("data/french", exist_ok=True)
 TAGS = set("""EarningsPerShareDiluted EarningsPerShareBasic EarningsPerShareBasicAndDiluted
 IncomeLossFromContinuingOperationsPerDilutedShare IncomeLossFromContinuingOperationsPerBasicShare
@@ -46,7 +49,7 @@ def get(url, tries=4):
     r = None
     for i in range(tries):
         try:
-            r = requests.get(url, headers=UA, timeout=300)
+            r = requests.get(url, headers=SEC_UA if url.startswith("https://www.sec.gov/") else GEN_UA, timeout=300, allow_redirects=False)
             if r.status_code in (200, 403, 404): return r
         except requests.RequestException as e:
             print("retry", url, type(e).__name__, flush=True)
@@ -68,7 +71,7 @@ for n, q in enumerate(quarters):
     r = get(f"https://www.sec.gov/files/dera/data/financial-statement-data-sets/{q}.zip")
     code = None if r is None else r.status_code
     if code == 403:
-        print("REFUSED 403", q, r.text[:300], flush=True); push("partial"); sys.exit(3)
+        print("REFUSED 403", q, flush=True); push("partial"); sys.exit(3)
     if code != 200:
         print("missing", q, code, flush=True); missing.append(q); continue
     z = zipfile.ZipFile(io.BytesIO(r.content))
