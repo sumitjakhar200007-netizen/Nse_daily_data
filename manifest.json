@@ -910,5 +910,85 @@
    "value",
    "footnote"
   ]
+ },
+ "2021q1": {
+  "zip_bytes": 97900752,
+  "zip_sha256": "6a776a9fa3d974476101efa9a4bfc531b7cdc2763abd45a6f70dd240a223843b",
+  "num_rows_in": 3072093,
+  "num_rows_kept": 359806,
+  "filings_kept": 5589,
+  "num_columns": [
+   "adsh",
+   "tag",
+   "version",
+   "ddate",
+   "qtrs",
+   "uom",
+   "segments",
+   "coreg",
+   "value",
+   "footnote"
+  ],
+  "broken_rows": []
+ },
+ "2021q2": {
+  "zip_bytes": 90864175,
+  "zip_sha256": "528b91432896eba74661c20481edb327809f3a0bf00e01d81821fe8e6078bc33",
+  "num_rows_in": 2833915,
+  "num_rows_kept": 317001,
+  "filings_kept": 6885,
+  "num_columns": [
+   "adsh",
+   "tag",
+   "version",
+   "ddate",
+   "qtrs",
+   "uom",
+   "segments",
+   "coreg",
+   "value",
+   "footnote"
+  ],
+  "broken_rows": []
+ },
+ "2021q3": {
+  "zip_bytes": 97252395,
+  "zip_sha256": "0fae2ceb149c0fe7e83b35b19157f910c864dee7e25d5ecf8b93dc42ee261b99",
+  "num_rows_in": 3172372,
+  "num_rows_kept": 395494,
+  "filings_kept": 6856,
+  "num_columns": [
+   "adsh",
+   "tag",
+   "version",
+   "ddate",
+   "qtrs",
+   "uom",
+   "segments",
+   "coreg",
+   "value",
+   "footnote"
+  ],
+  "broken_rows": []
+ },
+ "2021q4": {
+  "zip_bytes": 102642081,
+  "zip_sha256": "30d21449c0488e71dfb88ba8f85644a0e72194864e95111b3c1c120b3514c594",
+  "num_rows_in": 3389370,
+  "num_rows_kept": 411113,
+  "filings_kept": 6963,
+  "num_columns": [
+   "adsh",
+   "tag",
+   "version",
+   "ddate",
+   "qtrs",
+   "uom",
+   "segments",
+   "coreg",
+   "value",
+   "footnote"
+  ],
+  "broken_rows": []
  }
 }
