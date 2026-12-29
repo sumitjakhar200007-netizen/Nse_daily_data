@@ -4,3 +4,4 @@ run_ist,status,signal_date,entry_date,message
 2026-12-24 00:38,NOTHING NEW,2026-12-23,,"picks from 2026-12-23 are already logged (no new session: holiday, weekend or data not out yet)"
 2026-12-24 20:07,LOGGED,2026-12-24,2026-12-28,SELL POLICYBZR and SELL ADANIGREEN for 2026-12-28
 2026-12-29 05:07,LOGGED,2026-12-28,2026-12-29,SELL YESBANK and SELL ANGELONE for 2026-12-29
+2026-12-30 02:32,LOGGED,2026-12-29,2026-12-30,BUY APARINDS and BUY PRESTIGE for 2026-12-30
