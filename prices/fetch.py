@@ -27,12 +27,13 @@ for s, y in W:
             if n: d[n.group(1)] = html.unescape(v.group(1)) if v else ""
         if urllib.parse.urlparse(url).hostname != "www.histdata.com": stop("the form points to another site")
         if not rp.can_fetch(UA, url): stop("robots.txt asks robots not to use the download form")
-        print(s, y, {k: v for k, v in d.items() if k != "tk"}); time.sleep(20)
+        print(s, y, {k: v for k, v in d.items() if k != "tk"}); time.sleep(8)
         try: st, ct, z = get(url, d, page)
         except urllib.error.HTTPError as e: stop("download %s %d answered %d" % (s, y, e.code))
+        if not z: print("  empty file at the source, skipped"); time.sleep(20); continue
         if z[:2] != b"PK": stop("not a zip for %s %d (%s, %d bytes)" % (s, y, ct, len(z)))
         p = "/tmp/%s_%d.zip" % (s, y); open(p, "wb").write(z)
         print("  ", [(i.filename, i.file_size) for i in zipfile.ZipFile(p).infolist()])
         subprocess.run(["openssl", "cms", "-encrypt", "-binary", "-aes256", "-outform", "DER", "-in", p, "-out", "out/%s_%d.zip.enc" % (s, y), "prices/public.pem"], check=True)
-        time.sleep(40)
-print("all ten saved")
+        time.sleep(20)
+print("done")
