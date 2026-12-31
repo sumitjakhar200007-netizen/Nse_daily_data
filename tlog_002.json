@@ -1,0 +1,77 @@
+{
+"codes": {
+"200": 1194,
+"400": 9
+},
+"minutes": 19,
+"asked": 400,
+"notes": [
+[
+"INE455F01025",
+"2024-04",
+[
+[
+"INE455F01025",
+"{\"status\":\"error\",\"errors\":[{\"errorCode\":\"UDAPI100011\",\"message\":\"Invalid Instrument key\",\"propertyP"
+]
+],
+false
+],
+[
+"INE483S01038",
+"2024-04",
+[
+[
+"INE483S01038",
+"empty"
+],
+[
+"INE483S01020",
+"{\"status\":\"error\",\"errors\":[{\"errorCode\":\"UDAPI100011\",\"message\":\"Invalid Instrument key\",\"propertyP"
+]
+],
+false
+],
+[
+"INE483S01038",
+"2024-03",
+[
+[
+"INE483S01038",
+"empty"
+],
+[
+"INE483S01020",
+"{\"status\":\"error\",\"errors\":[{\"errorCode\":\"UDAPI100011\",\"message\":\"Invalid Instrument key\",\"propertyP"
+]
+],
+false
+],
+[
+"INE455F01025",
+"2024-02",
+[
+[
+"INE455F01025",
+"{\"status\":\"error\",\"errors\":[{\"errorCode\":\"UDAPI100011\",\"message\":\"Invalid Instrument key\",\"propertyP"
+]
+],
+false
+],
+[
+"INE483S01038",
+"2024-02",
+[
+[
+"INE483S01038",
+"empty"
+],
+[
+"INE483S01020",
+"{\"status\":\"error\",\"errors\":[{\"errorCode\":\"UDAPI100011\",\"message\":\"Invalid Instrument key\",\"propertyP"
+]
+],
+false
+]
+]
+}
