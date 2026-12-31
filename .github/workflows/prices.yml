@@ -1,0 +1,20 @@
+name: price-history
+# One-off download of public price history. Runs only on a push to this branch, saves only encrypted files.
+on:
+  push:
+    branches: [price-history]
+    paths: ["prices/**", ".github/workflows/prices.yml"]
+permissions:
+  contents: write
+concurrency: { group: price-history, cancel-in-progress: false }
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -I prices/fetch.py
+      - name: Save encrypted files
+        run: |
+          git config user.name "nse-data-bot"; git config user.email "actions@users.noreply.github.com"
+          git add out && git commit -qm "Encrypted price files" && git push -q
