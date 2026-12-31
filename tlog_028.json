@@ -1,0 +1,21 @@
+{
+"codes": {
+"200": 11468,
+"400": 155
+},
+"minutes": 180,
+"asked": 400,
+"notes": [
+[
+"INE572A01036",
+"2025-11",
+[
+[
+"INE572A01036",
+"{\"status\":\"error\",\"errors\":[{\"errorCode\":\"UDAPI100011\",\"message\":\"Invalid Instrument key\",\"propertyP"
+]
+],
+false
+]
+]
+}
