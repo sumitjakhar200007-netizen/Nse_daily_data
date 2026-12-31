@@ -1,0 +1,128 @@
+{
+"codes": {
+"200": 9505,
+"400": 116
+},
+"minutes": 149,
+"asked": 400,
+"notes": [
+[
+"INE334L01012",
+"2023-02",
+[
+[
+"INE334L01012",
+"{\"status\":\"error\",\"errors\":[{\"errorCode\":\"UDAPI100011\",\"message\":\"Invalid Instrument key\",\"propertyP"
+]
+],
+false
+],
+[
+"INE884B01025",
+"2023-02",
+[
+[
+"INE884B01025",
+"empty"
+]
+],
+false
+],
+[
+"INE884B01025",
+"2023-01",
+[
+[
+"INE884B01025",
+"empty"
+]
+],
+false
+],
+[
+"INE246F01010",
+"2022-12",
+[
+[
+"INE246F01010",
+"{\"status\":\"error\",\"errors\":[{\"errorCode\":\"UDAPI100011\",\"message\":\"Invalid Instrument key\",\"propertyP"
+]
+],
+false
+],
+[
+"INE266D01021",
+"2022-12",
+[
+[
+"INE266D01021",
+"empty"
+]
+],
+false
+],
+[
+"INE274G01010",
+"2022-12",
+[
+[
+"INE274G01010",
+"{\"status\":\"error\",\"errors\":[{\"errorCode\":\"UDAPI100011\",\"message\":\"Invalid Instrument key\",\"propertyP"
+]
+],
+false
+],
+[
+"INE285B01017",
+"2022-12",
+[
+[
+"INE285B01017",
+"{\"status\":\"error\",\"errors\":[{\"errorCode\":\"UDAPI100011\",\"message\":\"Invalid Instrument key\",\"propertyP"
+]
+],
+false
+],
+[
+"INE359U01028",
+"2022-12",
+[
+[
+"INE359U01028",
+"empty"
+],
+[
+"INE359U01010",
+"{\"status\":\"error\",\"errors\":[{\"errorCode\":\"UDAPI100011\",\"message\":\"Invalid Instrument key\",\"propertyP"
+]
+],
+false
+],
+[
+"INE572A01036",
+"2022-12",
+[
+[
+"INE572A01036",
+"{\"status\":\"error\",\"errors\":[{\"errorCode\":\"UDAPI100011\",\"message\":\"Invalid Instrument key\",\"propertyP"
+],
+[
+"INE572A01028",
+"{\"status\":\"error\",\"errors\":[{\"errorCode\":\"UDAPI100011\",\"message\":\"Invalid Instrument key\",\"propertyP"
+]
+],
+false
+],
+[
+"INE274G01010",
+"2022-11",
+[
+[
+"INE274G01010",
+"{\"status\":\"error\",\"errors\":[{\"errorCode\":\"UDAPI100011\",\"message\":\"Invalid Instrument key\",\"propertyP"
+]
+],
+false
+]
+]
+}
