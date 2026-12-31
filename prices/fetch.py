@@ -12,8 +12,9 @@ except urllib.error.HTTPError as e:
     rb = ""
 print("robots.txt:\n" + rb[:1500]); rp = urllib.robotparser.RobotFileParser(); rp.parse(rb.splitlines())
 os.makedirs("out", exist_ok=True)
-for s in ("xagusd", "wtiusd"):
-    for y in range(2021, 2026):
+W = [("wtiusd", y) for y in (2024, 2025, 2023, 2022, 2021)] + [("xagusd", y) for y in (2025, 2024, 2023, 2022, 2021)]
+for s, y in W:
+    if 1:
         page = "%s/download-free-forex-historical-data/?/ascii/1-minute-bar-quotes/%s/%d" % (B, s, y)
         if not rp.can_fetch(UA, page): stop("robots.txt asks robots not to open this page")
         try: st, ct, b = get(page)
@@ -26,12 +27,12 @@ for s in ("xagusd", "wtiusd"):
             if n: d[n.group(1)] = html.unescape(v.group(1)) if v else ""
         if urllib.parse.urlparse(url).hostname != "www.histdata.com": stop("the form points to another site")
         if not rp.can_fetch(UA, url): stop("robots.txt asks robots not to use the download form")
-        print(s, y, {k: v for k, v in d.items() if k != "tk"}); time.sleep(8)
+        print(s, y, {k: v for k, v in d.items() if k != "tk"}); time.sleep(20)
         try: st, ct, z = get(url, d, page)
         except urllib.error.HTTPError as e: stop("download %s %d answered %d" % (s, y, e.code))
         if z[:2] != b"PK": stop("not a zip for %s %d (%s, %d bytes)" % (s, y, ct, len(z)))
         p = "/tmp/%s_%d.zip" % (s, y); open(p, "wb").write(z)
         print("  ", [(i.filename, i.file_size) for i in zipfile.ZipFile(p).infolist()])
         subprocess.run(["openssl", "cms", "-encrypt", "-binary", "-aes256", "-outform", "DER", "-in", p, "-out", "out/%s_%d.zip.enc" % (s, y), "prices/public.pem"], check=True)
-        time.sleep(12)
+        time.sleep(40)
 print("all ten saved")
