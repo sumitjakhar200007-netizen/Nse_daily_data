@@ -22,3 +22,4 @@ jobs:
           git clone -q --depth 1 -b stock-candles-data "$U" data || { git init -q -b stock-candles-data data; git -C data remote add origin "$U"; }
           git -C data config user.name "nse-data-bot"; git -C data config user.email "actions@users.noreply.github.com"
       - run: python3 candles/fetch_candles.py
+      - run: python3 candles/fetch_close.py
