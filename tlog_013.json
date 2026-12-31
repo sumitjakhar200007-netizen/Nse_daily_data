@@ -1,0 +1,32 @@
+{
+"codes": {
+"200": 5555,
+"400": 56
+},
+"minutes": 87,
+"asked": 400,
+"notes": [
+[
+"INE675C01017",
+"2026-01",
+[
+[
+"INE675C01017",
+"{\"status\":\"error\",\"errors\":[{\"errorCode\":\"UDAPI100011\",\"message\":\"Invalid Instrument key\",\"propertyP"
+]
+],
+false
+],
+[
+"INE675C01017",
+"2025-12",
+[
+[
+"INE675C01017",
+"{\"status\":\"error\",\"errors\":[{\"errorCode\":\"UDAPI100011\",\"message\":\"Invalid Instrument key\",\"propertyP"
+]
+],
+false
+]
+]
+}
