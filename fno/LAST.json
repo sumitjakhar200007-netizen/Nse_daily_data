@@ -1,10 +1,9 @@
 {
- "run": "2027-01-02 03:13 IST",
+ "run": "2027-01-02 12:46 IST",
  "futures": "2027-01-01",
  "ban": "2027-01-04",
  "fills": "2027-01-01",
  "notes": [
-  "bhavcopy 2026-12-25: BadZipFile File is not a zip file",
-  "one-minute prices: 162 added, 162 incomplete (asked again next time), 1 missing"
+  "one-minute prices: 163 added, 162 incomplete (asked again next time), 0 missing"
  ]
 }
